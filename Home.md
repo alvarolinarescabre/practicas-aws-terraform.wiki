@@ -4,13 +4,6 @@ Colección de 30 ejercicios prácticos de Terraform sobre AWS, organizados por n
 
 > **Requisitos:** Terraform 1.11 o superior y AWS provider 6.x. Todas las soluciones asumen la región `us-east-1` y el bloque `terraform`/`provider` del ejercicio 1.
 
-## Índice
-
-- [[Nivel Básico](https://claude.ai/chat/d38ad988-b437-43ab-9147-bc76afda0d86?artifact=60f90de8-d463-4a05-ae4e-72050a2fc516#nivel-b%C3%A1sico)](#nivel-básico) (1–8)
-- [[Nivel Intermedio](https://claude.ai/chat/d38ad988-b437-43ab-9147-bc76afda0d86?artifact=60f90de8-d463-4a05-ae4e-72050a2fc516#nivel-intermedio)](#nivel-intermedio) (9–16)
-- [[Nivel Avanzado](https://claude.ai/chat/d38ad988-b437-43ab-9147-bc76afda0d86?artifact=60f90de8-d463-4a05-ae4e-72050a2fc516#nivel-avanzado)](#nivel-avanzado) (17–23)
-- [[Nivel Profesional](https://claude.ai/chat/d38ad988-b437-43ab-9147-bc76afda0d86?artifact=60f90de8-d463-4a05-ae4e-72050a2fc516#nivel-profesional)](#nivel-profesional) (24–30)
-
 ---
 
 ## Nivel Básico
