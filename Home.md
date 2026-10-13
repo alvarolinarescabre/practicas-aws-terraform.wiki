@@ -4006,5 +4006,3 @@ jobs:
 </details>
 
 ---
-
-¡Enhorabuena! Has recorrido Terraform desde el primer `terraform init` hasta un pipeline de CI/CD. Para seguir aprendiendo, consulta los [tutoriales oficiales de Terraform](https://developer.hashicorp.com/terraform/tutorials) y la preparación de la [certificación Terraform Associate](https://developer.hashicorp.com/certifications/infrastructure-automation).
